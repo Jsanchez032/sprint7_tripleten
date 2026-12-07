@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 import plotly.graph_objects as go
 
-car_data = pd.read_csv("C:\\Users\\juan-\\Documents\\Jupyter\\TripleTen\\Sprint 7\\Proyecto_final\\sprint7_tripleten\\vehicles_us.csv")
+car_data = pd.read_csv("vehicles_us.csv")
 
 #creamos encabezado para la app
 st.header("Exploratory Data Analysis (EDA) of Car Data")
